@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebooks (exclude run_pipeline)
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+
+# Cache
+cache/
+*.cache
+
+# Results and outputs
+results.json
+evaluation_results.json
+*.json.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+

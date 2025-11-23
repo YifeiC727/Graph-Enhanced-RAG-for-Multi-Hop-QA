@@ -1,0 +1,29 @@
+# Graph-Enhanced RAG System - Requirements
+# Python 3.8+ required
+
+# LlamaIndex - Vector retrieval and indexing
+llama-index>=0.10.0
+llama-index-embeddings-openai>=0.1.0
+llama-index-postprocessor-flag-embedding-reranker>=0.1.0
+
+# OpenAI API
+openai>=1.0.0
+
+# Graph processing
+networkx>=3.0
+
+# Progress bar
+tqdm>=4.65.0
+
+# Sentence embeddings
+sentence-transformers>=2.2.0
+
+# NLP tools
+spacy>=3.5.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Note: After installing, run:
+# python -m spacy download en_core_web_sm
+
